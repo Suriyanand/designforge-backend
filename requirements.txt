@@ -1,13 +1,25 @@
+# Core
 fastapi==0.109.0
 uvicorn[standard]==0.27.0
 pydantic==2.5.3
 pydantic-settings==2.1.0
 python-multipart==0.0.6
+
+# AI
 google-generativeai==0.4.0
 pillow==10.2.0
 python-dotenv==1.0.0
-supabase==2.3.0
-qdrant-client==1.7.0
+
+# CRITICAL: Pin NumPy to 1.x for ChromaDB compatibility
+numpy<2.0.0
+
+# Vector DB & Embeddings (with NumPy 1.x)
 sentence-transformers==2.3.1
 chromadb==0.4.22
+
+# GitHub
 PyGithub==2.1.1
+
+# Optional
+supabase==2.3.0
+qdrant-client==1.7.0
